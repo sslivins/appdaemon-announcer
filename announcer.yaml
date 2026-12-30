@@ -64,10 +64,12 @@ announcer:
   tts:
     engine: tts.home_assistant_cloud
     cache: true
-    # Voice for the HA Cloud engine (Azure neural voices). AvaNeural is a clear,
-    # natural female voice. Browse others in HA: Developer Tools > Actions >
-    # tts.speak, or query tts/engine/voices. Omit to use the engine default.
-    voice: AvaNeural
+    # Voice for the HA Cloud engine (Azure neural voices). AndrewNeural is a
+    # relaxed, conversational male voice (chosen 2026-09-25). Browse others in
+    # HA: Developer Tools > Actions > tts.speak, or query tts/engine/voices.
+    # 132 en-US voices are available; many also accept a style suffix, e.g.
+    # AriaNeural||friendly or JennyNeural||assistant. Omit to use the default.
+    voice: AndrewNeural
     # language: en-US      # optional; defaults to the engine's default
 
   # ======================================================================
